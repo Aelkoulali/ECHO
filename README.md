@@ -1,4 +1,4 @@
-# 🗂️ ECHO 👜
+# 🗂️ ECHO 🛍️
 A responsive e-commerce product catalog built with HTML, Tailwind CSS, and JavaScript. Users can filter and sort products in real time.
 
 ## ✅ Key Features
